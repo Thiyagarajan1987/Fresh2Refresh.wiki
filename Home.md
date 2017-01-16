@@ -11,9 +11,6 @@ TABLE OF CONTENTS:
 * Creating, Compiling and Dynamic Loading
 * Example program for Calling C from R using .C
 
-Source from Fresh2Refresh - [C language](http://fresh2refresh.com/c-programming/c-language-history/) and
-(fresh2refresh.com/c-programming/calling-c-r-programming-language/)
-
 1. What is R?
 
 R is a programming language which provides statistical, graphical techniques for data analysis.
@@ -44,3 +41,6 @@ R CMD SHLIB -lgsl –lgslcblas test.c
 After compiling, we get the compiled code file name as test.so
 Then, this compiled code should be loaded in running R session using the  command dyn.load(“test.so”)
 Once above dynamic load is done, all the functions written in C file will be available for R to call.
+
+Source from Fresh2Refresh - [C language](http://fresh2refresh.com/c-programming/c-language-history/) and
+(fresh2refresh.com/c-programming/calling-c-r-programming-language/)
