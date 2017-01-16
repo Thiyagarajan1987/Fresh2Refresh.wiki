@@ -12,4 +12,4 @@ TABLE OF CONTENTS:
 * Example program for Calling C from R using .C
 
 Source from Fresh2Refresh - [C language](http://fresh2refresh.com/c-programming/c-language-history/) and
-http://fresh2refresh.com/c-programming/calling-c-r-programming-language/
+(fresh2refresh.com/c-programming/calling-c-r-programming-language/)
